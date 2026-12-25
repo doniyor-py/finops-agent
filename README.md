@@ -1,6 +1,6 @@
-# Finoks
+# FinOps Agent
 
-[![tests](https://github.com/doniyor-py/Finoks/actions/workflows/tests.yml/badge.svg)](https://github.com/doniyor-py/Finoks/actions/workflows/tests.yml)
+[![tests](https://github.com/doniyor-py/finops-agent/actions/workflows/tests.yml/badge.svg)](https://github.com/doniyor-py/finops-agent/actions/workflows/tests.yml)
 
 Built at **Cursor Hack London (30 Apr 2026)**.
 
@@ -81,7 +81,7 @@ required for full functionality:
 ## Repository layout
 
 ```
-finoks/
+finops-agent/
 ├── backend/        FastAPI app, agent loop, AML detector, Specter client
 │   └── tests/      pytest suite
 ├── frontend/       React 18 + Vite SPA
